@@ -2,6 +2,7 @@ spring:
   application:
     name: spring-boot-kotlin-basics
 
+
 quotes:
   search:
     ignore-case: true
@@ -15,3 +16,5 @@ quotes:
       - "funny"
       - "tech"
       - "wisdom"
+server:
+  port: 8090
