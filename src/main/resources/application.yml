@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: spring-boot-kotlin-basics
+
+quotes:
+  search:
+    ignore-case: true
+    min-length: 3
+  validation:
+    min-content-length: 5
+    max-content-length: 500
+    require-author: true
+    allowed-categories:
+      - "motivational"
+      - "funny"
+      - "tech"
+      - "wisdom"
